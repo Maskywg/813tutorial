@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>乘著AI的翅膀，開創魅力人生 工作坊</title>
+    <!-- 載入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* 淺灰色背景 */
+            color: #334155; /* 深灰色文字 */
+            /* Subtle dot pattern for background */
+            background-image: url("data:image/svg+xml,%3Csvg width='10' height='10' viewBox='0 0 10 10' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='5' cy='5' r='1' fill='%23cbd5e1' fill-opacity='0.3'/%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .section-card {
+            background-color: #ffffff;
+            border-radius: 1.5rem; /* 圓角 */
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* 陰影 */
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            transition: transform 0.3s ease-in-out;
+            border-top: 4px solid #e2e8f0; /* Subtle top border for separation */
+        }
+        .section-card:hover {
+            transform: translateY(-5px); /* 懸停效果 */
+        }
+        .section-title {
+            font-size: 2.25rem; /* 標題大小 */
+            font-weight: 700; /* 粗體 */
+            color: #1e293b; /* 更深的標題顏色 */
+            margin-bottom: 1.5rem;
+            text-align: center;
+            display: flex; /* Make title a flex container */
+            align-items: center; /* Vertically align items */
+            justify-content: center; /* Center content */
+        }
+        .section-title svg {
+            margin: 0 0.75rem; /* Space around icons */
+            width: 2.25rem; /* Icon size matches title size */
+            height: 2.25rem;
+            color: #6366f1; /* Icon color */
+        }
+        .subsection-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #334155;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .link-button {
+            display: inline-block;
+            background-color: #4f46e5; /* 紫色按鈕 */
+            color: white;
+            padding: 0.8rem 1.8rem;
+            border-radius: 0.75rem; /* 圓角按鈕 */
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out;
+        }
+        .link-button:hover {
+            background-color: #4338ca; /* 深一點的紫色 */
+            transform: translateY(-2px);
+        }
+        ul {
+            list-style-type: disc;
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        ol {
+            list-style-type: decimal;
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        li {
+            margin-bottom: 0.5rem;
+        }
+        .price-list {
+            background-color: #f8fafc; /* 淺藍色背景 */
+            border-left: 4px solid #6366f1; /* 左側邊框 */
+            padding: 1rem 1.5rem;
+            border-radius: 0.75rem;
+            margin-top: 1rem;
+        }
+        .price-list p {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <header class="bg-gradient-to-r from-blue-600 to-purple-600 text-white py-8 shadow-lg relative">
+        <div class="container flex items-center justify-between relative">
+            <!-- Logo on the left -->
+            <img src="images/charmlife.png" alt="AI Charm & Possibilities Logo" class="h-20 w-auto sm:h-24 md:h-28 lg:h-32 mr-4">
+
+            <!-- Title and subtitle centered in the remaining space -->
+            <div class="flex-grow text-center">
+                <h1 class="text-4xl sm:text-5xl font-extrabold mb-2">乘著AI的翅膀，開創魅力人生</h1>
+                <p class="text-xl sm:text-2xl font-light">工作坊內容總覽</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container py-8">
+
+        <!-- Part 1: AI 軟體分類 + agent -->
+        <section class="section-card">
+            <h2 class="section-title">
+                <!-- Brain/Intelligence Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                    <path fill-rule="evenodd" d="M12 2.25c-5.16 0-9.25 4.09-9.25 9.25s4.09 9.25 9.25 9.25 9.25-4.09 9.25-9.25S17.16 2.25 12 2.25ZM12 3.75c4.34 0 7.75 3.41 7.75 7.75S16.34 19.25 12 19.25 4.25 15.84 4.25 11.5 7.66 3.75 12 3.75Z" clip-rule="evenodd" />
+                    <path d="M12 7.75a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V8.5a.75.75 0 0 1 .75-.75ZM12 14.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5a.75.75 0 0 1 .75-.75ZM15.75 11a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5a.75.75 0 0 1 .75-.75ZM8.25 11a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5a.75.75 0 0 1 .75-.75Z" />
+                </svg>
+                Part 1：AI 軟體分類 + agent
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                    <path fill-rule="evenodd" d="M12 2.25c-5.16 0-9.25 4.09-9.25 9.25s4.09 9.25 9.25 9.25 9.25-4.09 9.25-9.25S17.16 2.25 12 2.25ZM12 3.75c4.34 0 7.75 3.41 7.75 7.75S16.34 19.25 12 19.25 4.25 15.84 4.25 11.5 7.66 3.75 12 3.75Z" clip-rule="evenodd" />
+                    <path d="M12 7.75a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V8.5a.75.75 0 0 1 .75-.75ZM12 14.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5a.75.75 0 0 1 .75-.75ZM15.75 11a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5a.75.75 0 0 1 .75-.75ZM8.25 11a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5a.75.75 0 0 1 .75-.75Z" />
+                </svg>
+            </h2>
+            <p class="text-lg mb-6 leading-relaxed">
+                本環節將帶您探索各種AI軟體工具的分類，並深入了解AI Agent（代理人）的概念與應用。
+                透過這個互動式的瀏覽器，您可以更直觀地掌握AI工具的生態系統。
+            </p>
+            <div class="text-center">
+                <a href="https://maskywg.github.io/AllAI-agent2/AI%20%E8%BB%9F%E9%AB%94%E5%88%86%E9%A1%9E%EF%BC%8Bagent/AI%E8%BB%9F%E9%AB%94%E7%B8%BD%E6%95%B4%E7%90%86logo%E7%89%88%E6%9C%80%E7%B5%82" target="_blank" class="link-button">
+                    前往「AI 軟體分類 + agent」教學頁面
+                </a>
+            </div>
+        </section>
+
+        <!-- Part 2: AI 音樂影片生成工作坊 -->
+        <section class="section-card">
+            <h2 class="section-title">
+                <!-- Music Note Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                    <path fill-rule="evenodd" d="M19.86 1.5c-.534 0-1.054.167-1.476.474l-11.4 7.95a.75.75 0 0 0-.214.549V17.5c0 1.241-.94 2.25-2.125 2.25S3 18.741 3 17.5V9.789a.75.75 0 0 0-.214-.549L1.716 7.026A1.5 1.5 0 0 1 3.192 4.5h15.356a1.5 1.5 0 0 1 1.476 1.974l-1.8 2.476a.75.75 0 0 0 .214.549V17.5c0 1.241-.94 2.25-2.125 2.25S15 18.741 15 17.5V8.55l4.86-3.385A1.5 1.5 0 0 0 19.86 1.5Z" clip-rule="evenodd" />
+                </svg>
+                Part 2：AI 音樂影片生成工作坊
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                    <path fill-rule="evenodd" d="M19.86 1.5c-.534 0-1.054.167-1.476.474l-11.4 7.95a.75.75 0 0 0-.214.549V17.5c0 1.241-.94 2.25-2.125 2.25S3 18.741 3 17.5V9.789a.75.75 0 0 0-.214-.549L1.716 7.026A1.5 1.5 0 0 1 3.192 4.5h15.356a1.5 1.5 0 0 1 1.476 1.974l-1.8 2.476a.75.75 0 0 0 .214.549V17.5c0 1.241-.94 2.25-2.125 2.25S15 18.741 15 17.5V8.55l4.86-3.385A1.5 1.5 0 0 0 19.86 1.5Z" clip-rule="evenodd" />
+                </svg>
+            </h2>
+            <p class="text-lg mb-6 leading-relaxed">
+                本工作坊將引導您從零開始，利用多種AI工具，逐步打造出專屬的個人化音樂影片。
+                從歌詞創作到影片剪輯，讓AI成為您創意實現的最佳夥伴。
+                <br><br>
+                在音樂生成步驟中，您可以選個喜歡的風格和節奏。
+            </p>
+            <div class="text-center">
+                <a href="https://maskywg.github.io/AI-workshop-MVC.3/AI%20%E9%9F%B3%E6%A8%82%E5%BD%B1%E7%89%87%E7%94%9F%E6%88%90%E5%B7%A5%E4%BD%9C%E5%9D%8A" target="_blank" class="link-button">
+                    前往「AI 音樂影片生成工作坊」教學頁面
+                </a>
+            </div>
+        </section>
+
+        <!-- Part 3: 程式魔法之旅 -->
+        <section class="section-card">
+            <h2 class="section-title">
+                <!-- Code Brackets Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                    <path fill-rule="evenodd" d="M11.47 2.47a.75.75 0 0 1 1.06 0l4.5 4.5a.75.75 0 0 1-1.06 1.06L12 4.06 7.97 8.03a.75.75 0 0 1-1.06-1.06l4.5-4.5Z" clip-rule="evenodd" />
+                    <path fill-rule="evenodd" d="M12 11.25a.75.75 0 0 1 .75.75v7.5a.75.75 0 0 1-1.5 0V12a.75.75 0 0 1 .75-.75Z" clip-rule="evenodd" />
+                    <path fill-rule="evenodd" d="M7.5 12.75a.75.75 0 0 1 .75.75v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 .75-.75ZM15.75 12.75a.75.75 0 0 1 .75.75v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 .75-.75Z" clip-rule="evenodd" />
+                </svg>
+                Part 3：程式魔法之旅
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                    <path fill-rule="evenodd" d="M11.47 2.47a.75.75 0 0 1 1.06 0l4.5 4.5a.75.75 0 0 1-1.06 1.06L12 4.06 7.97 8.03a.75.75 0 0 1-1.06-1.06l4.5-4.5Z" clip-rule="evenodd" />
+                    <path fill-rule="evenodd" d="M12 11.25a.75.75 0 0 1 .75.75v7.5a.75.75 0 0 1-1.5 0V12a.75.75 0 0 1 .75-.75Z" clip-rule="evenodd" />
+                    <path fill-rule="evenodd" d="M7.5 12.75a.75.75 0 0 1 .75.75v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 .75-.75ZM15.75 12.75a.75.75 0 0 1 .75.75v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 .75-.75Z" clip-rule="evenodd" />
+                </svg>
+            </h2>
+            <p class="text-lg mb-6 leading-relaxed">
+                本教學將帶您踏上一段「程式魔法之旅」，學習如何將由AI（Gemini）生成的程式碼，
+                透過 GitHub Pages 的魔力，輕鬆發佈成一個可公開瀏覽的即時網頁！
+            </p>
+            <div class="text-center">
+                <a href="https://maskywg.github.io/codetopagefinal3/%E7%A8%8B%E5%BC%8F%E9%AD%94%E6%B3%95%E4%B9%8B%E6%97%85%E7%B5%82%E6%A5%B5%E7%89%88/codetopage" target="_blank" class="link-button">
+                    前往「程式魔法之旅」教學頁面
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white py-6 text-center">
+        <div class="container">
+            <p>&copy; 2025 乘著AI的翅膀，開創魅力人生 工作坊</p>
+            <p class="text-sm mt-2">內容由 Masky Wang 提供與指導</p>
+        </div>
+    </footer>
+</body>
+</html>
